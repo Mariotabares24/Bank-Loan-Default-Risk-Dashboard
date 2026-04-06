@@ -1,0 +1,28 @@
+# Raw data (too large for git)
+data/raw/
+data/raw/*.csv
+
+# Processed data (can be regenerated)
+data/processed/*.csv
+data/exports/*.csv
+
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
